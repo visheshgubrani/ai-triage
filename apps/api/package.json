@@ -24,8 +24,8 @@
     "@ai-triage/storage": "workspace:*",
     "@ai-triage/telemetry": "workspace:*",
     "@ai-triage/webhooks": "workspace:*",
-    "@hono/node-server": "^2.1.5",
-    "@hono/zod-validator": "^0.9.1",
+    "@hono/node-server": "^2.2.0",
+    "@hono/zod-validator": "^0.9.2",
     "hono": "^4.13.16",
     "ipaddr.js": "^2.5.0",
     "zod": "^4.6.7"
